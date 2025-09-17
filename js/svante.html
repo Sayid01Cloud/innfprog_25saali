@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>svantes karakter</title>
+
+</head>
+<body>
+    <h1>svantes karakter</h1>
+    <p id="resultat"></p>
+    
+    <script>
+// Først: registrer svantes resultat på deleksamen
+var deleksamen1 = 72;
+var deleksamen2 = 28;
+var deleksamen3 = 57;
+var deleksamen4 = 66; 
+
+// vi oppretter en teller= 0, for å kunne telle antall eksamener
+
+var antallEksamenerBestått = 0; 
+if(deleksamen1 >= 40) { antallEksamenerBestått++;
+}
+if(deleksamen2 >= 40) { antallEksamenerBestått++;
+}
+if(deleksamen3 >= 40) { antallEksamenerBestått++;
+}
+if(deleksamen4 >= 40) { antallEksamenerBestått++;
+}
+
+
+consol.log(antallEksamenerBestått);
+
+
+// Her skal vi ta imot og skrive ut resulat
+
+        var resultat =  "B";
+
+if(resultat=== "F") { document.getElementById("resultat").innerHTML = "svante har ikke bestått kurset"; }
+
+    else { document.getElementById("resultat").innerHTML= "svante har bestått kurset med karakter"  + resultat; }
+
+
+        
+
+
+    </script>
+</body>
+</html>

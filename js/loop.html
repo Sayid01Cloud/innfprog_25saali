@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loops</title>
+</head>
+<body>
+    <script>
+        // for-løkker
+        // tar imot tre parametre: initialisering, betingelse og inkrementering/dekrementering
+        for(let teller = 0; teller < 10; teller++)
+            {
+            console.log(teller)}
+            
+
+            const start = 0
+            const slutt= 100
+            let sum = 0
+
+// Legg sammen tall mellom a og b
+
+            for (let teller = start; teller <= slutt; teller ++){
+                sum += teller}
+
+                console.log(sum)
+
+                // gangetabellen
+
+                let gangetabellen = [ ]
+
+                for(let n= 1; n <= 10; n++ ){
+                    let row= []
+                    for(let i = 1; i <= 10; i++){
+                        row.push(n * i)
+                    }
+                    gangetabellen.push(row)
+                }
+                        console.log(gangetabellen)
+
+                        // sjekk om tall er delelig på X
+
+                        const x = 0
+                        const z= 3
+                        const y = 100
+
+
+                        for (let teller= x; teller <= y; teller++)
+                        if(teller % z ===0){
+                            console.log (`$(teller)`)
+
+
+                        }
+                     
+                        const months= ["januar", "febuar", "mars", "april", "mai", "juni",  "juli", "august", "september", "oktober", "november", " desember"] 
+                    const date= {
+                        year: new Date().getFullYear(),
+                        month: new Date().getMonth() + 1,
+                    
+                    
+
+                    }
+                    console.log(date)
+
+
+
+                    const famObj = [{
+                        fName: "thor",
+                        birthyear: 1990,
+                        birthmonth: 7,
+                        birthday: 10
+                    },
+                    {
+                        fName: "Tora",
+                        birthyear: 1954,
+                        birthmonth: 5,
+                        birthday: 19
+                    },
+
+                    ,{
+                        fName: "Ask",
+                        birthyear: 2019,
+                        birthmonth: 11,
+                        birthday: 19
+                    },
+
+                    {
+                        fName: "Eik",
+                        birthyear: 2021,
+                        birthmonth: 7,
+                        birthday: 28
+
+                    }
+
+                    ]
+
+                for(let teller = 0; teller <famObj.length; teller++){
+                if(date.month <= famObj[teller].birthmonth){
+                    console.log (`${famObj[teller].fName} ${date.year - famObj[teller].birthyear } ${months[famObj[teller] .birthmonth -1]}`)
+                } else {
+                    console.log (`${famObj[teller].fName} ${date.year - famObj[teller].birthyear} ${months[famObj[teller] .birthmonth -1]}`)
+                }
+            }
+                
+                
+           
+                
+
+                //for in-løkker
+const person = {
+    name: "thor",
+    age: (new Date().getFullYear()) - 1990,
+    location: "Halden"}
+
+    for(let Key in person){
+        console.log(key+ ":")
+    }
+// forEach "Løkker"
+
+const numbers = [4, 3, 5, 6, 10, 100, 24]
+let total = 0
+
+numbers.forEach((item) => total += item)
+
+console.log(total)
+
+//While-Løkker
+
+let teller = 0
+
+while(teller > 10){
+    teller++
+    console.log(teller)
+}
+ </script>
+    
+</body>
+</html>
